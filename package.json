@@ -61,12 +61,10 @@
   ],
   "main": "./lib/short",
   "engines": {
-    "node": ">=0.10.0"
+    "node": ">=20.19.1"
   },
   "dependencies": {
-    "bluebird": "^3.5.3",
-    "mongoose": "4.0.6",
-    "node-promise": "0.5.8",
+    "mongoose": "8.18.0",
     "short-id": "0.1.0-1",
     "shortid": "^2.2.14"
   },

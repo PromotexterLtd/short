@@ -23,4 +23,9 @@ ShortURLSchema = new Schema({
   created_at : { type : Date, default: Date.now },
 }, options);
 
-exports.ShortURL = new wrapper.Model(mongoose.model('ShortURL', ShortURLSchema));
+exports.init = function(connection) {
+  if (!exports.ShortURL) {
+    exports.ShortURL = new wrapper.Model(connection.model('ShortURL', ShortURLSchema));
+  }
+  return exports.ShortURL;
+};
